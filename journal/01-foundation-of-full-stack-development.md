@@ -1,6 +1,6 @@
 # Journal 01: Foundation of Full Stack Development
 
-**Date:** 20 December 2026  
+**Date:** 07/12/2026  
 **Topic:** Foundation of Full Stack Development
 
 ## 1. Aim
